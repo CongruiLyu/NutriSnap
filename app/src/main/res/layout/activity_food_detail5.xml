@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 食物图片 -->
+        <ImageView
+            android:id="@+id/food_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/sample0"
+            android:elevation="2dp" />
+
+        <!-- 食物名称 -->
+        <TextView
+            android:id="@+id/food_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="食物名称"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <!-- 七大营养素 -->
+        <TextView
+            android:id="@+id/food_calorie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="热量: 53 千卡/100g"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/food_protein"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="蛋白质: 0g"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/food_fat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="脂肪: 0g"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/food_carb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="碳水化合物: 14g"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/food_fiber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="膳食纤维: 2g"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/food_sugar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="糖: 10g"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/food_na"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="钠: 1mg"
+            android:textSize="18sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- 食物介绍 -->
+        <TextView
+            android:id="@+id/food_intro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="介绍: 苹果是一种常见水果，富含维生素C。"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

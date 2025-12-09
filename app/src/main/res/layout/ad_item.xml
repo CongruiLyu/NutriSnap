@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!-- ad_item.xml -->
+    <!-- 针对广告轮播图的图片设计的大小 -->
+    <ImageView
+        android:id="@+id/iv_ad_image"
+        android:layout_width="match_parent"
+        android:layout_height="175dp"
+        android:layout_marginBottom="10dp"
+        android:scaleType="centerCrop" />
+
+
+</LinearLayout>

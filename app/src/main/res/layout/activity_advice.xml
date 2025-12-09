@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainHomeToolClass.AdviceActivity">
+
+    <!--  以下是滚动页面-->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="parent"
+        >
+    <!-- 滚动界面内嵌一个线性布局 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <!-- 滚动区域中的内容 -->
+        <!--
+        在这里我们使用了线性布局嵌套卡片嵌套线性布局的方式实现
+        -->
+        <!--以下是 第一层线性布局，主要包含用户头像和用户名称
+        顶部显示用户头像和信息 -->
+        <LinearLayout
+            android:id="@+id/userinformation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+        <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+        <androidx.cardview.widget.CardView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            app:cardElevation="4dp"
+            app:cardCornerRadius="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_home"
+            android:padding="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginRight="0dp">  <!-- 右边距 -->
+        <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+        <LinearLayout
+            android:layout_marginLeft="0dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+
+            android:gravity="center_horizontal">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="减肥宝典"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"/>
+
+
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="减肥是一个需要长期坚持的过程，并不仅仅是为了改善外观，更重要的是为了促进健康、提高生活质量。一个健康的减肥方法应该注重科学性和可持续性，避免短期极端的饮食限制或过度运动，而是通过合理的饮食控制、适量的运动和良好的生活习惯来实现减重目标。"
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/main_loseweight"
+                        ></ImageView>
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                     android:text="建立合理的饮食计划
+减肥的关键在于创建热量赤字，即消耗的热量要超过摄入的热量。然而，这并不意味着要通过极端限制食量来达到减肥效果。相反，合理的饮食结构更为重要。首先，减少高热量、高糖分的食物，如糖果、碳酸饮料、油炸食品等。这些食物不仅提供过多的空白热量，还容易导致血糖波动，增加脂肪存储。
+
+饮食中应包含丰富的蔬菜、水果、全谷物和优质蛋白质。蔬菜和水果富含纤维、维生素和矿物质，是非常适合减肥时摄入的食物。纤维能够增加饱腹感，帮助控制食欲，同时促进肠道健康。全谷物，如糙米、燕麦、全麦面包等，含有较多的膳食纤维，并能提供持续的能量，有助于避免低血糖时的暴饮暴食。
+
+优质蛋白质对减肥同样重要，因为它有助于增加饱腹感并促进肌肉的恢复与增长。蛋白质丰富的食物包括鱼类、鸡胸肉、豆类、低脂奶制品等。避免过多摄入加工肉类，因为它们可能含有过多的盐分和不健康的脂肪。
+
+此外，要保持合理的饮食频率和份量。可以尝试分为多餐进食，每日四至五餐小餐，避免暴饮暴食的情况。每餐控制好食量，避免过量进食。"
+                      android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/main_loseweight2"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                       android:text="增加适量的有氧运动
+运动是减肥过程中不可或缺的一部分。有氧运动能够帮助消耗卡路里，增强心肺功能，同时减少体内脂肪。推荐每周进行150分钟的中等强度有氧运动，如快走、跑步、骑行、游泳等。运动的时间可以分散在一周的不同天数进行，每次运动至少持续30分钟。
+
+此外，增加运动强度可以帮助更快地减肥。比如，跑步相较于快走能够消耗更多的卡路里。如果你能够在跑步时加入间歇训练（HIIT），则能够在短时间内达到更高的运动强度，进一步提高脂肪燃烧效果。
+
+对于一些不喜欢跑步的人，可以选择其他有氧运动方式，如游泳、跳绳或跳舞等，这些活动同样能够帮助消耗卡路里，并增加乐趣，避免运动带来的单调感。"
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+        <androidx.cardview.widget.CardView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            app:cardElevation="4dp"
+            app:cardCornerRadius="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_home"
+            android:padding="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginRight="0dp">  <!-- 右边距 -->
+            <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+            <LinearLayout
+                android:padding="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="280dp"
+                    android:src="@drawable/main_loseweight3"
+                    ></ImageView>
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+        <!-- 三层嵌套 -->
+    </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="结合力量训练增加肌肉量
+力量训练对减肥也是至关重要的，因为它有助于增加肌肉量，提升基础代谢率（BMR）。肌肉组织比脂肪组织消耗更多的卡路里，增加肌肉量能够在静止状态下消耗更多的热量，从而提高减肥效果。每周进行2至3次力量训练，涵盖全身肌群，尤其是核心肌群、下肢和上肢的训练。
+
+力量训练并不意味着你必须去健身房，简单的自重训练如俯卧撑、深蹲、弓步蹲、仰卧起坐等也可以有效增加肌肉，提升代谢。随着训练的进展，可以逐渐增加负重或更高强度的训练方式。"
+ android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/main_loseweight4"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="保持充足的睡眠
+充足的睡眠是减肥过程中被常常忽视的一个因素。研究表明，睡眠不足会增加体内的饥饿激素（如胃饥饿素）水平，使得人们在白天更加容易产生食欲，从而导致摄入更多的热量。长时间的睡眠不足还会导致新陈代谢变慢，影响脂肪的燃烧。成年人每天应保证7至9小时的高质量睡眠，以帮助身体恢复、调节荷尔蒙，并提高减肥效果。"
+
+ android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/main_loseweight5"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="管理压力和情绪饮食
+压力和情绪问题也是减肥过程中常见的障碍。很多人在情绪低落或焦虑时会不自觉地暴饮暴食，这种行为被称为“情绪性进食”。高压状态下，体内的皮质醇水平会上升，这不仅会促进脂肪储存，特别是腹部脂肪的增加，还会干扰食欲控制。因此，减肥时要学会管理压力和负面情绪。
+
+可以通过冥想、深呼吸、瑜伽或其他放松技巧来缓解压力，保持心理健康。同时，建立良好的饮食习惯，避免情绪影响饮食决策。设法避免把食物当作情绪安慰的工具。"
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/main_loseweight6"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="制定实际可行的目标
+减肥是一个长期的过程，需要耐心和毅力。在开始减肥之前，设定一个明确而实际的目标非常重要。目标应具体、可衡量，并能够在一定时间内实现。避免设定过于苛刻或不切实际的目标，这会导致失望和放弃。
+
+可以将减肥目标分解为短期和长期目标，例如：每月减重2-3公斤，逐步减少脂肪比例，而不是只关注体重数字。通过记录进展，定期评估目标的达成情况，并根据需要做出调整。"
+
+ android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="减肥不仅仅是关于减少体重，更是为了改善整体健康。通过合理的饮食、规律的运动、适当的休息和良好的心理管理，减肥可以变得更加科学和可持续。减肥过程中的关键在于建立健康的生活方式，并坚持长期保持，而不是依赖短期的极端方法。"
+
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+
+        <!-- 更多内容可以添加到这里 -->
+        <!-- 可以添加更多的TextView、ImageView等控件 -->
+    </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

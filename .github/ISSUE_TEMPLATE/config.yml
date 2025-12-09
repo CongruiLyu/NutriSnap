@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/yourusername/NutriSnap/discussions
+    about: Ask questions, discuss ideas, or seek help
+  - name: 📖 Docs / Wiki
+    url: https://github.com/yourusername/NutriSnap/wiki
+    about: Read project docs and FAQ

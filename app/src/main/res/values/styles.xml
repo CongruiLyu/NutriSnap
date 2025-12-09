@@ -1,0 +1,7 @@
+<resources>
+    <!-- 圆形裁剪样式 -->
+    <style name="CircularShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item> <!-- 使图片裁剪成圆形 -->
+    </style>
+</resources>

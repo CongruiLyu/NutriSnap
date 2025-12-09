@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainHomeToolClass.MainGuessLike">
+    <!--  以下是滚动页面-->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="parent"
+        >
+        <!-- 滚动界面内嵌一个线性布局 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+            <!-- 滚动区域中的内容 -->
+            <!--
+                   在这里我们使用了线性布局嵌套卡片嵌套线性布局的方式实现
+                   -->
+            <!--以下是 第一层线性布局，主要包含用户头像和用户名称
+            顶部显示用户头像和信息 -->
+            <LinearLayout
+                android:id="@+id/userinformation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:layout_marginLeft="0dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+
+                        android:gravity="center_horizontal">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="减脂水果沙拉"
+                            android:textSize="30sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="15dp"
+                            android:layout_marginBottom="15dp"/>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="减脂水果沙拉具有低热量高饱腹感、丰富的营养，可以调节肠道健康，提供天然甜味减少糖摄入，维持体能与代谢。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/fruitsalad1"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+android:text="水果沙拉含有丰富的水分和膳食纤维，热量低但饱腹感强，能够帮助减少高热量食物的摄入，是减脂期间的理想选择。
+水果富含维生素、矿物质和抗氧化剂，如维生素C、钾和多酚等，有助于增强免疫力、改善皮肤状态，并降低炎症水平。
+水果中的膳食纤维有助于促进肠道蠕动，改善消化系统功能，同时有助于减少便秘问题。水果提供天然甜味，
+可以减少对加工糖和高热量甜点的需求，帮助控制体重。水果中的天然果糖能够为身体提供健康的能量，
+而其中的维生素B族和矿物质能促进代谢，让身体更高效地燃烧脂肪。"
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/fruitsalad2"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+android:text="所需材料:\n
+苹果：1个\n
+香蕉：1根\n
+橙子：1个\n
+奇异果：1个\n
+蓝莓：50克\n
+生菜：2片\n
+酸奶（无糖）：100毫升\n
+杏仁片：适量\n
+蜂蜜（可选）：少量\n
+"
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/fruitsalad3"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="制作步骤:\n准备水果,苹果、奇异果和橙子洗净后去皮切块。
+香蕉切片，蓝莓清洗备用。\n
+准备生菜.
+将生菜洗净后切成小片或撕成块状，铺在沙拉碗底部。\n
+混合水果,
+将切好的苹果、香蕉、橙子、奇异果和蓝莓混合在一个大碗里，搅拌均匀。\n
+加入酸奶,倒入无糖酸奶，搅拌至所有水果均匀裹上酸奶。如果想增加甜味，可根据需要添加少量蜂蜜。\n
+撒上杏仁片,将杏仁片轻轻撒在水果沙拉的顶部，增加口感和营养。\n
+装盘享用,
+将水果沙拉装盘，可以冷藏10分钟后享用口感更佳。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="注意事项:\n
+避免高糖水果过量
+虽然水果天然健康，但如葡萄、榴莲等高糖水果热量较高，建议适量食用。
+
+选择无糖酸奶
+减脂期间应避免使用含糖酸奶，改用无糖或低脂酸奶作为沙拉酱。
+
+控制总量
+水果虽好，但热量也需控制。一次水果沙拉的总量建议控制在300-400克以内。
+
+搭配低脂饮食
+水果沙拉可以作为早餐、加餐或轻食晚餐，但要搭配低脂、均衡的饮食结构，避免其他高热量食品的摄入。
+
+"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+android:text="减脂水果沙拉是一种营养丰富、制作简单、适合减脂期间的健康美食。它不仅可以满足对甜食的需求，还能提供维生素、矿物质和膳食纤维，帮助调节肠道、提升代谢，同时维持健康的体能状态。通过合理搭配水果和低脂酱料，你可以轻松享受减脂水果沙拉带来的美味与健康。"
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+    <!-- 更多内容可以添加到这里 -->
+    <!-- 可以添加更多的TextView、ImageView等控件 -->
+</LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 选中状态 -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#32CD32" /> <!-- 绿框背景 -->
+            <stroke android:width="2dp" android:color="#32CD32" /> <!-- 绿框边框 -->
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+    <!-- 默认状态 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- 白框背景 -->
+            <stroke android:width="2dp" android:color="#000000" /> <!-- 黑框边框 -->
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+</selector>

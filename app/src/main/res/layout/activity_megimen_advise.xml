@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainHomeToolClass.MegimenAdvise">
+
+    <!--  以下是滚动页面-->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="parent"
+        >
+        <!-- 滚动界面内嵌一个线性布局 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+            <!-- 滚动区域中的内容 -->
+            <!--
+                   在这里我们使用了线性布局嵌套卡片嵌套线性布局的方式实现
+                   -->
+            <!--以下是 第一层线性布局，主要包含用户头像和用户名称
+            顶部显示用户头像和信息 -->
+            <LinearLayout
+                android:id="@+id/userinformation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:layout_marginLeft="0dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+
+                        android:gravity="center_horizontal">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="养生方法"
+                            android:textSize="30sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="15dp"
+                            android:layout_marginBottom="15dp"/>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="养生是通过科学的生活方式、饮食习惯和心理调节，保持身心健康、延缓衰老、预防疾病的一种生活实践。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen1"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="饮食养生
+\n保持营养均衡
+\n每餐应包括 主食（如全谷物）、蛋白质（如鱼、鸡肉、豆类）、蔬菜水果 和 健康脂肪。
+避免偏食，多样化摄入食物，确保微量元素和维生素的充足供应。
+\n控制饮食量
+\n遵循“七分饱”的原则，避免暴饮暴食，减轻肠胃负担。
+每餐少量多餐，每天 4-5 餐有助于稳定血糖，避免长时间饥饿。
+\n根据季节调整饮食
+\n春季：适量食用清淡且富含维生素的食物，如绿色蔬菜和春笋。
+\n夏季：多吃清热解暑的食物，如西瓜、苦瓜、绿豆汤。
+\n秋季：滋阴润燥，多吃雪梨、百合、银耳等。
+\n冬季：适当温补，如羊肉、山药、红枣、枸杞。
+\n多喝水
+\n保持每天 1.5-2 升的水摄入量，有助于促进代谢和排毒。
+喝温水为宜，避免冰水刺激肠胃。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen2"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text=" 运动养生
+\n适度的有氧运动
+\n每周至少进行 150 分钟 的中等强度有氧运动，如快走、游泳、骑车、跑步等，有助于改善心肺功能。
+早晨进行适量慢跑或快走可以激活新陈代谢。
+\n结合力量训练
+\n每周进行 2-3 次力量训练，增强肌肉力量和骨密度，预防骨质疏松。
+简单的动作如深蹲、俯卧撑、平板支撑即可有效增强体能。
+\n结合柔韧性训练
+\n练习瑜伽、太极拳或拉伸，放松肌肉，提高身体柔韧性，预防关节僵硬。
+\n注意运动时间
+\n运动最好安排在早晨或下午，避免空腹运动。
+睡前避免高强度运动，以免影响睡眠。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen3"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+android:text="四季养生建议
+\n春季养生
+\n以“养肝”为主，多吃绿色蔬菜，如菠菜、荠菜。
+保持心情舒畅，避免春季情绪波动。
+\n夏季养生
+\n以“养心”为主，避免高温中暑，适量喝绿豆汤或菊花茶。
+避免长时间暴晒，多饮水，预防脱水。
+\n秋季养生
+\n以“养肺”为主，注重润燥，多吃梨、银耳。
+注意早晚温差，适当增添衣物。
+\n冬季养生
+\n以“养肾”为主，多吃温补食物，如羊肉、黑豆。
+加强保暖，避免寒邪入体。"
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen4"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="结合中医养生
+\n经络养生
+\n可以通过按压穴位（如足三里、内关）来促进气血循环。
+定期泡脚，温水中加入艾草或姜片，有助于驱寒、促进血液循环。
+\n中药养生
+\n根据体质适当选用药食同源的材料，如枸杞、红枣、山药、菊花茶。
+饮用养生茶，如枸杞菊花茶、红枣姜茶，既暖身又养气血。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen5"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="作息养生
+\n保持规律的睡眠
+\n每天保证 7-8 小时的睡眠，尽量在晚上 11 点前入睡。
+睡前放松，可以通过阅读、听轻音乐或冥想来帮助入眠。
+\n适当午休
+\n午休 20-30 分钟可以缓解疲劳，提升下午的工作效率，但不宜超过1小时。
+\n避免熬夜
+\n熬夜会破坏身体的生物钟，影响内分泌，长期熬夜容易导致免疫力下降和多种慢性病。
+\n早睡早起
+\n早晨起床后，建议用温水清洁口腔并空腹喝一杯温水，有助于清理肠胃。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="280dp"
+                            android:src="@drawable/main_regimen6"
+                            ></ImageView>
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+android:text="心理养生
+\n保持积极心态
+\n学会接受生活中的不完美，减少对未来的焦虑。
+与家人、朋友多沟通，建立良好的人际关系。
+\n学会减压
+\n当压力过大时，可以通过深呼吸、冥想、散步或听音乐来缓解。
+定期进行心理调节，比如记录每日感恩事项或参加兴趣活动。
+\n培养兴趣爱好
+\n阅读、种植、手工艺等兴趣爱好能够丰富生活，帮助释放负面情绪。
+\n避免情绪内耗
+\n及时处理负面情绪，不要长期积压；必要时可以寻求专业心理帮助。"
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+                <androidx.cardview.widget.CardView
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    app:cardElevation="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:layout_constraintTop_toBottomOf="@id/tv_home"
+                    android:padding="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp">  <!-- 右边距 -->
+                    <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                    <LinearLayout
+                        android:padding="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+android:text="养生是一种长期的、综合性的生活方式。通过科学的饮食、适量的运动、规律的作息和积极的心理调节，可以有效提升生活质量，延缓衰老，预防疾病。在实践养生时，需要因人而异，根据自己的身体状况、生活习惯和环境选择适合的养生方法。坚持健康的生活方式，养生便能事半功倍，为健康长寿奠定坚实的基础。"
+
+                            android:textSize="19sp" />
+
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+                <!-- 三层嵌套 -->
+            </LinearLayout>
+    <!-- 更多内容可以添加到这里 -->
+    <!-- 可以添加更多的TextView、ImageView等控件 -->
+</LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

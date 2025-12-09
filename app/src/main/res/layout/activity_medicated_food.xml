@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainHomeToolClass.MedicatedFood">
+
+    <!--  以下是滚动页面-->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="parent"
+        >
+    <!-- 滚动界面内嵌一个线性布局 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+    <!-- 滚动区域中的内容 -->
+    <!--
+           在这里我们使用了线性布局嵌套卡片嵌套线性布局的方式实现
+           -->
+    <!--以下是 第一层线性布局，主要包含用户头像和用户名称
+    顶部显示用户头像和信息 -->
+    <LinearLayout
+        android:id="@+id/userinformation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+        <androidx.cardview.widget.CardView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            app:cardElevation="4dp"
+            app:cardCornerRadius="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_home"
+            android:padding="0dp"
+            android:layout_marginLeft="0dp"
+            android:layout_marginRight="0dp">  <!-- 右边距 -->
+            <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+            <LinearLayout
+                android:layout_marginLeft="0dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+
+                android:gravity="center_horizontal">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="药食同源"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="15dp"/>
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+        <!-- 三层嵌套 -->
+    </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+android:text="理论基础\n“药食同源”是中国传统医学的重要理论之一，指的是某些食物既可作为日常膳食，也具有一定的药用价值，可用于调节人体机能、预防疾病和促进健康。这一理论的核心在于“治未病”，强调通过日常饮食调养身体，达到防病、治病的目的。
+药食同源的概念可以追溯到《黄帝内经》，其中提出“药以祛之，食以随之”“五谷为养，五果为助，五畜为益，五菜为充”的思想，强调食物和药物的相辅相成。此外，《神农本草经》中记录了许多具有药用价值的食物，将它们列为“上品”，可供长期食用以养生、防病。"
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/medicatedfood1"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="现代医学和营养学研究表明，许多药食同源的食材含有丰富的活性成分（如多糖、黄酮类、皂苷等），这些成分具有抗炎、抗氧化、免疫调节、降血脂等功效。药食同源食材的作用主要包括：
+增强免疫力：通过调节免疫系统提高机体对疾病的抵抗能力。
+抗炎抗氧化：帮助清除自由基，减少炎症反应。
+调节代谢：改善血糖、血脂，促进新陈代谢。
+调节五脏功能：根据中医理论，特定食材对应五脏六腑的调养。"
+
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/medicatedfood2"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="常见药食同源食材:\n山药:\n功效：健脾益胃、补肺固肾。适用于脾虚腹泻、肺虚咳嗽。\n用法：可煮粥、炖汤或清炒食用。
+\n枸杞:\n功效：滋补肝肾、益精明目。适用于视力减退、疲劳虚弱。\n用法：泡茶、煮汤或直接作为零食食用。
+\n莲子:\n功效：补脾止泻、养心安神。适用于失眠、脾虚泄泻。\n用法：可用于煮粥、炖汤或制成甜品。
+\n红枣:\n功效：补中益气、养血安神。适用于贫血、体弱乏力。\n用法：泡茶、煮粥或与汤菜搭配。
+\n黄芪:\n功效：补气固表、利水消肿。适用于免疫力低下、疲劳乏力。\n用法：可煮汤、泡茶或与其他食材炖煮。
+\n薏苡仁（薏米）:\n功效：利水渗湿、健脾除痹。适用于水肿、湿热体质。\n用法：常用于煮粥、煲汤。
+\n百合:\n功效：润肺止咳、清心安神。适用于肺燥咳嗽、失眠多梦。\n用法：可用作煮粥、炖甜品。"
+
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/medicatedfood3"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="根据体质选择食材
+\n脾胃虚弱：适宜山药、薏苡仁、莲子等健脾益气食材。
+\n气血不足：可选红枣、枸杞、黄芪等补气血食材。
+\n肺燥咳嗽：适宜百合、梨、银耳等润肺食材。
+\n季节性调理
+\n春季：适宜食用枸杞、黄芪等，养肝益气。
+\n夏季：可用薏苡仁、绿豆、莲子清热祛湿。
+\n秋季：多食百合、银耳、雪梨，滋阴润燥。
+\n冬季：选用红枣、山药、羊肉等温补食材。
+\n合理搭配
+\n药食同源的食材通常需要搭配其他食材，以增强其疗效。例如，山药炖排骨补中益气；莲子百合银耳羹滋阴润肺；黄芪炖鸡补气养血。
+\n坚持适量与长期食用
+\n药食同源的食材需长期坚持，并控制食用量。过量摄入可能引起不适，例如枸杞过多会引起上火，薏苡仁过量会损伤脾胃。
+\n结合日常饮食习惯
+\n药食同源的调养应融入日常饮食中，如将莲子、山药添加到粥中，或将枸杞、红枣泡水饮用，这样既方便又实用。"
+
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="280dp"
+                        android:src="@drawable/medicatedfood4"
+                        ></ImageView>
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+android:text="辨证施治
+\n药食同源食材虽然安全，但应根据个人体质和健康状况选择。例如，湿热体质者不宜多吃红枣，脾胃虚寒者不宜过量食用寒凉食材。
+\n避免长期单一食用
+\n长期单一食用某种药食同源食材可能引起营养失衡或不良反应，应适当搭配和轮换。
+\n注意药物相互作用
+\n如果正在服用药物，应咨询医生，避免药食同源食材与药物产生不良的相互作用。"
+
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- 以下是卡片，用来包裹之后的线性布局，使得界面好看 -->
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_home"
+                android:padding="0dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp">  <!-- 右边距 -->
+                <!-- 这是最后一层线性布局，主要用来包裹里边的组件 -->
+                <LinearLayout
+                    android:padding="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+android:text="药食同源是一种注重预防与调养的健康理念，通过选择适合自身体质的食材，结合季节和生活习惯，可以在日常饮食中实现养生和健康管理。科学地使用药食同源食材，不仅能促进身体机能的改善，还能帮助预防疾病，为长久健康打下良好的基础。"
+                        android:textSize="19sp" />
+
+
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- 看，这就是线性布局包裹卡片包裹线性布局 -->
+            <!-- 三层嵌套 -->
+        </LinearLayout>
+
+        <!-- 更多内容可以添加到这里 -->
+        <!-- 可以添加更多的TextView、ImageView等控件 -->
+    </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
